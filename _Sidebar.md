@@ -1,2 +1,3 @@
+* [[Home]]
 * [[Principles]]
 * [[Directory Structure]]
