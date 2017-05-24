@@ -1,5 +1,3 @@
-# Principles
-
 ## Drupal CSS standards
 
 As this is a Drupal theme, it tries to follow [Drupal CSS standards](https://www.drupal.org/docs/develop/standards/css).
