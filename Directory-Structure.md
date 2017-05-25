@@ -1,3 +1,23 @@
+Simplified directory structure:
+
+```
+├── dist
+│   ├── _patterns
+│   │   ├── 00-atoms
+│   │   │   └── [patternSubtype]
+│   │   │       └── [pattern]
+│   │   ├── 01-molecules
+│   │   ├── 02-organisms
+│   │   └── 03-templates
+│   ├── css
+│   ├── images
+│   ├── js
+│   └── sass
+│       └── partials
+└── templates
+```
+
+
 ## `./dist/`
 
 The `dist` directory contains the part of the theme that can be used as a Pattern Lab StarterKit, independently of Drupal. This directory is mapped to Pattern Lab's `source` directory and the contents are used to generate the style guide. The directory is called `dist` to make the theme installable as a StarterKit.
@@ -7,7 +27,7 @@ Although the name of the directory and the structure below it are based on Patte
 
 ## `./dist/_patterns/`
 
-The `_patterns` directory contains subdirectories for the different atomic design pattern types (theme components): atoms, molecules, organisms, templates and pages.
+The `_patterns` directory contains subdirectories for the different atomic design pattern types (components): atoms, molecules, organisms, templates and pages.
 
 Page pattern types are not used by the theme, as they are really just instances of templates populated with content, and useful only in Pattern Lab.
 
