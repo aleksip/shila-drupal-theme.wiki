@@ -22,7 +22,12 @@ _patterns/[patternType]/[patternSubtype]/[pattern]/[pattern].html.twig
 
 Although Pattern Lab does not currently properly support the `.html.twig` extension, the theme uses it because it is used by Drupal and is a convention recommended by the Symfony project.
 
-Pattern type directories are mapped as Twig namespaces in Drupal by the [Component Libraries](https://www.drupal.org/project/components) module, which is required for the theme to function properly. The mapping is configured in `./shila_theme.info.yml`.
+
+### Twig namespaces
+
+Pattern type directories are registered as Twig namespaces (`@atoms`, `@molecules`, `@organisms` and `@templates`) in Drupal by the [Component Libraries](https://www.drupal.org/project/components) module, which is required for the theme to function properly. The mapping is configured in `./shila_theme.info.yml`.
+
+Twig templates (both Drupal templates and component templates) can then refer to component files using the namespace instead of the full path. Pattern Lab supports these namespaces as well. This documentation also uses these namespaces when referring to component files.
 
 
 ## `./dist/css/`
