@@ -3,12 +3,12 @@ Simplified directory structure:
 ```
 ├── dist
 │   ├── _patterns
-│   │   ├── 00-atoms
-│   │   │   └── [patternSubtype]
-│   │   │       └── [pattern]
-│   │   ├── 01-molecules
-│   │   ├── 02-organisms
-│   │   └── 03-templates
+│   │   ├── [patternType]
+│   │   │   ├── [patternSubtype]
+│   │   │   │   ├── [pattern]
+│   │   │   │   └── ...
+│   │   │   └── ...
+│   │   └── ...
 │   ├── css
 │   ├── images
 │   ├── js
@@ -29,18 +29,9 @@ Although the name of the directory and the structure below it are based on Patte
 
 The `_patterns` directory contains subdirectories for the different atomic design pattern types (components): atoms, molecules, organisms, templates and pages.
 
-Page pattern types are not used by the theme, as they are really just instances of templates populated with content, and useful only in Pattern Lab.
+Each pattern type directory contains pattern subtype directories, which are used to group together related patterns. 
 
-Pattern type directories contain pattern subtype directories, which are used to group together related patterns. Each pattern (Twig file) has its own folder.
-
-
-The naming convention used is:
-
-```
-_patterns/[patternType]/[patternSubtype]/[pattern]/[pattern].html.twig
-```
-
-Although Pattern Lab does not currently properly support the `.html.twig` extension, the theme uses it because it is used by Drupal and is a convention recommended by the Symfony project.
+Finally, each pattern subtype directory contains pattern directories ([[component folders|Components#component-folders]]).
 
 
 ### Twig namespaces
