@@ -4,3 +4,4 @@ Shila theme for Drupal 8 is an [atomic design](http://bradfrost.com/blog/post/at
 * [[Directory Structure]]
 * [[Global Page Structure]]
 * [[Components]]
+* [[Gulp]]
