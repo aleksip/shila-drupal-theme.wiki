@@ -20,7 +20,11 @@ Simplified directory structure:
 
 ## `./dist/`
 
-The `dist` directory contains the part of the theme that can be used as a Pattern Lab StarterKit, independently of Drupal. This directory is mapped to Pattern Lab's `source` directory and the contents are used to generate the style guide. The directory is called `dist` to make the theme installable as a StarterKit.
+The `dist` directory contains the part of the theme that can be used in Pattern Lab, independently of Drupal.
+
+The directory is called `dist` to make the Shila theme repository installable as a StarterKit.
+
+When Pattern Lab is installed in the theme directory, the `dist` directory should be configured to be Pattern Lab's `source` folder.
 
 Although the name of the directory and the structure below it are based on Pattern Lab's requirements, Pattern Lab integration is completely optional.
 
@@ -63,7 +67,7 @@ The `partials` directory contains Sass partial files, which can be made either g
 
 ### `./dist/sass/partials/_imports.scss`
 
-The `_imports.scss` file imports all Sass files that should be globally available, such as frameworks like Singularity and shila-css. `_imports.scss` itself is imported by all main Sass files as the first imported Sass partial. It must not generate any CSS.
+The `_imports.scss` file imports all Sass files that should be globally available, such as frameworks like shila-css. `_imports.scss` itself is imported by all main Sass files as the first imported Sass partial. It must not generate any CSS.
 
 `_imports.scss` can also contain globally available Sass variables, including default variable overrides. This means that it is the main file used to configure the theme's CSS output.
 

@@ -34,7 +34,7 @@ Components should have a reasonably short lower-case machine name. Dashes should
 Example:
 
 ```
-card
+shila-card
 ```
 
 
@@ -42,12 +42,10 @@ card
 
 The machine name should be used to name the component folder and should be used as a part of all appropriate component file names.
 
-A `shila-` namespace prefix is added to the machine name when it is used in folder and file names. This prefix is used to distinguish base Shila components from site specific components, which should have their own prefix.
-
 Example:
 
 ```
-shila-card/_shila-card.scss
+shila-card/_shila-card.component.scss
 shila-card/shila-card.twig.html
 shila-card/shila-card.ui_patterns.yml
 ```
@@ -62,9 +60,9 @@ The machine name should be used as the BEM block selector name of the component.
 Example:
 
 ```css
-.card {}
-.card__image {}
-.card__body {}
+.shila-card {}
+.shila-card__image {}
+.shila-card__body {}
 ```
 
 
@@ -89,12 +87,12 @@ Components are responsible for their internal layout. Components might have seve
 
 ### Layout file names
 
-Layout file names should add a `-layout` suffix to the component's machine name.
+Layout file names should add a `.layout.` part to the file name.
 
 Example:
 
 ```
-shila-card-layout.scss
+_shila-card.layout.scss
 ```
 
 
@@ -105,8 +103,8 @@ Layout mixin names should have the component's machine name as a prefix and `-la
 Example:
 
 ```scss
-@mixin card-layout() {}
-@mixin card-breakpoint-layout() {}
+@mixin shila-card-layout() {}
+@mixin shila-card-breakpoint-layout() {}
 ```
 
 
@@ -117,8 +115,8 @@ When possible, components should provide classes for applying layouts. These cla
 Example:
 
 ```scss
-.card--layout-horizontal {
-  @include card-breakpoint-layout('horizontal');
+.shila-card--layout-horizontal {
+  @include shila-card-breakpoint-layout('horizontal');
 }
 ```
 
