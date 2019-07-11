@@ -1,7 +1,7 @@
 Simplified directory structure:
 
 ```
-├── dist
+├── source
 │   ├── _patterns
 │   │   ├── [patternType]
 │   │   │   ├── [patternSubtype]
@@ -18,18 +18,14 @@ Simplified directory structure:
 ```
 
 
-## `./dist/`
+## `./source/`
 
-The `dist` directory contains the part of the theme that can be used in Pattern Lab, independently of Drupal.
+The `source` directory contains the part of the theme that can be used in Pattern Lab, independently of Drupal.
 
-The directory is called `dist` to make the Shila theme repository installable as a StarterKit.
-
-When Pattern Lab is installed in the theme directory, the `dist` directory should be configured to be Pattern Lab's `source` folder.
-
-Although the name of the directory and the structure below it are based on Pattern Lab's requirements, Pattern Lab integration is completely optional.
+Although the name of the directory and the structure below it are based on Pattern Lab's conventions and requirements, Pattern Lab integration is completely optional.
 
 
-## `./dist/_patterns/`
+## `./source/_patterns/`
 
 The `_patterns` directory contains subdirectories for the different atomic design pattern types (components): atoms, molecules, organisms, templates and pages.
 
@@ -45,34 +41,34 @@ Pattern type directories are registered as Twig namespaces (`@atoms`, `@molecule
 Twig templates (both Drupal templates and component templates) can then refer to component files using the namespace instead of the full path. Pattern Lab supports these namespaces as well. This documentation also uses these namespaces when referring to component files.
 
 
-## `./dist/css/`
+## `./source/css/`
 
 The `css` directory contains all CSS files used by Drupal (and/or Pattern Lab, with some exceptions). This includes both files processed from Sass and standalone CSS files.
 
 
-## `./dist/images/`, `./dist/js/`
+## `./source/images/`, `./source/js/`
 
 These directories contain all globally available images and JavaScript.
 
 
-## `./dist/sass/`
+## `./source/sass/`
 
 The `sass` directory contains the main Sass files which are processed into the final CSS files used by the theme. The main Sass files are used to pull together relevant Sass partials, and should normally contain only `@import` rules.
 
 
-## `./dist/sass/partials/`
+## `./source/sass/partials/`
 
 The `partials` directory contains Sass partial files, which can be made either globally available by `_imports.scss` or available only to specific types of components by the main Sass files.
  
 
-### `./dist/sass/partials/_imports.scss`
+### `./source/sass/partials/_imports.scss`
 
 The `_imports.scss` file imports all Sass files that should be globally available, such as frameworks like shila-css. `_imports.scss` itself is imported by all main Sass files as the first imported Sass partial. It must not generate any CSS.
 
 `_imports.scss` can also contain globally available Sass variables, including default variable overrides. This means that it is the main file used to configure the theme's CSS output.
 
 
-## `./dist/_[annotations|data|layouts|macros|meta]/`, `./dist/styleguide/`
+## `./source/_[annotations|data|layouts|macros|meta]/`, `./source/styleguide/`
 
 These directories contain files used by Pattern Lab. For more details, please refer to the relevant Pattern Lab documentation.
 
@@ -81,4 +77,4 @@ These directories contain files used by Pattern Lab. For more details, please re
 
 The `templates` directory contains standard Drupal templates picked up by Drupal. The templates are grouped in subfolders in similar fashion to Drupal core themes.
 
-Almost all of these Drupal template files are so called '[presenter templates](https://micahgodbolt.com/blog/a-new-design-system-architecture/)'. This means that they don't contain HTML, instead they use Twig's `embed` and `include` statements to pull in components from `./dist/_patterns`. They usually also pass variables to the components, and often first process these variables in some way.
+Almost all of these Drupal template files are so called '[presenter templates](https://micahgodbolt.com/blog/a-new-design-system-architecture/)'. This means that they don't contain HTML, instead they use Twig's `embed` and `include` statements to pull in components from `./source/_patterns`. They usually also pass variables to the components, and often first process these variables in some way.

@@ -8,4 +8,4 @@ The theme includes a `./gulpfile.js`, which contains [Gulp](http://gulpjs.com/) 
 
 ## Configuring the gulpfile to work with your project
 
-The gulpfile reads a separate configuration file, `gulp-options.yml`, which can be used to configure project-specific options. The options are documented in that file.
+The gulpfile reads a separate configuration file, `gulp-config.yml`, which can be used to configure project-specific options. The options are documented in that file.
